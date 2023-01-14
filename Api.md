@@ -14,7 +14,7 @@
 }
 ```
 
-### Errror response
+### Error response
 ```json
 {
     "success": false,
