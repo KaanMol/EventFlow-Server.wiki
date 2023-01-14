@@ -19,7 +19,6 @@
     "error": {
         "code": 401,
         "message": "Login Required",
-        "description": "You need to login to access this resource."
     },
     "data": null,
 }
