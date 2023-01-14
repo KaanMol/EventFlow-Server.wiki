@@ -1,6 +1,4 @@
-# Application Programming Interface (API)
-
-## Response formats
+# Response formats
 
 ### Success response
 ```json
